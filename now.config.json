@@ -1,0 +1,6 @@
+{
+  "scope": "x_sofbv_comms_chat",
+  "scopeId": "f88fb51fde3346cfb2e9500d14eb59d1",
+  "name": "Comms Chat",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
